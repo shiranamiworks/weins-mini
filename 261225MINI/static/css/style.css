@@ -372,7 +372,7 @@ video {
   width: 94%;
   margin: auto;
   height: 12px;
-  background-color: #94A04C;
+  background-color: #B5191A;
   z-index: 2;
   animation: line01 .6s;
 }
@@ -393,7 +393,7 @@ video {
   width: 12px;
   margin: auto;
   height: 74%;
-  background-color: #94A04C;
+  background-color: #B5191A;
   z-index: 2;
   animation: line02 .6s;
 }
@@ -414,7 +414,7 @@ video {
   width: 12px;
   margin: auto;
   height: 0;
-  background-color: #94A04C;
+  background-color: #B5191A;
   z-index: 2;
   opacity: 0;
 }
@@ -425,7 +425,7 @@ video {
   width: 0;
   margin: auto;
   height: 12px;
-  background-color: #94A04C;
+  background-color: #B5191A;
   z-index: 2;
   opacity: 0;
 }
@@ -436,7 +436,7 @@ video {
   width: 0;
   margin: auto;
   height: 12px;
-  background-color: #94A04C;
+  background-color: #B5191A;
   z-index: 2;
   opacity: 0;
 }
@@ -455,7 +455,7 @@ video {
 
 @media screen and (max-width:768px) {
   .main-visual .line01{
-    bottom: 15%;
+    bottom: 13%;
 }
 .main-visual .line02{
     bottom: 15%;
@@ -467,13 +467,12 @@ video {
 .main-visual .line05{
    top:  8%;
 }
-    
 }
 
 .intro{
   text-align: center;
-  background: #2d46e0;
-  padding: 60px 0;
+  background: #B5191A;
+  padding: 80px 0 0;
   color: #fff;
 }
 .intro .tit{
@@ -483,17 +482,30 @@ video {
 .intro .txt{
   font-size: 18px;
   line-height: 1.6;
-  margin-bottom: 100px;
+  margin-bottom: 40px;
 }
-.intro .fukidashi{
-  max-width: 397px;
-  margin: 0 auto 40px;
+.intro .mini{
+  font-size: 12px;
+  line-height: 1.6;
+  margin-bottom: 80px;
+}
+.intro .img01{
+  max-width: 962px;
+  margin: 0 auto 100px;
+}
+.intro .roop-img{
+  background: #fff;
+  padding: 40px 0;
 }
 .intro .roop-img .image{
   margin-left: 20px;
 }
-.intro .list{
+.intro .list-tit{
+  max-width: 420px;
   margin: 80px auto 40px;
+}
+.intro .list{
+  margin: 0 auto;
   display: flex;
 }
 .intro .list li{
@@ -527,147 +539,127 @@ video {
 .intro .list .btn00 a span:hover{
   padding-left: 8px;
 }
-.intro .caps{
-  font-size: 11px;
-  line-height: 1.8;
-  text-align: left;
-  border-top: 1px dotted;
-  padding-top: 40px;
+.intro .green-bg{
+  background: #26D6C2;
+  padding: 80px 0;
+  margin-top: 80px;
 }
-
-.bg-fix{
-  position: relative;
-}
-.bg-fix .parallax {
-  background: url(../images/top/bg.jpg) top;
-  width: 100%;
-  height: 100vh;
-  position: sticky;
-  top: 0;
-  left: 0;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-}
-.bg-fix .present {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 2;
-}
-
-.bg-fix .area {
-  position: relative;
+ .green-bg .list-tit{
   max-width: 450px;
-  margin: auto;
-  padding: 70px 30px;
-  box-sizing: border-box;
-  border-radius: 8px;
-  background-color: #fff;
-  text-align: center;
-  z-index: 5;
+  margin: 0 auto 40px;
 }
-.bg-fix .area .image.txt img{
-    width: 80%;
-    margin: auto;
+ .white-bg {
+  background: #fff;
+  color: #000;
+  padding: 40px 0;
 }
-.bg-fix .area .tit{
-  font-size: 36px;
-  line-height: 1.4;
-  margin-bottom: 30px;
-}
-.bg-fix .area .txt{
-  font-size: 16px;
-  line-height: 1.6;
-  margin-bottom: 40px;
-}
-.bg-fix .area .info{
-  text-align: left;
-  font-size: 13px;
-  line-height: 1.6;
-  margin-bottom: 40px;
-
-}
-.bg-fix .area .mini{
+.intro .caps{
   text-align: left;
   font-size: 11px;
   line-height: 1.6;
-  margin-top: 40px;
 }
 
-.bg-fix .sec04{
-  position: relative;
-  margin-top: 40vh;
-  background: #fff;
-  z-index: 5;
+.lineup .pull {
+  text-align: center;
+  margin: 0 auto 60px;
 }
-.bg-fix .sec04 .wrap{
-  max-width: 900px;
-  width: 94%;
+.lineup .pull dt {
+  position: relative;
+  margin: auto;
+  padding: 30px 0 26px;
+  background: #000;
+  color: #fff;
+}
+.lineup .pull dt .tit {
+  text-align: center;
+  font-size: 26px;
+}
+.lineup .pull dt .pull-btn {
   margin: auto;
 }
-.bg-fix .sec04 .image{
-  margin-bottom: 50px;
-  position: relative;
-}
-.bg-fix .sec04 .tit {
-  position: absolute;
-  bottom: 14px;
-  left: 50%;
-  transform: translateX(-50%);
-}
-.bg-fix .outer {
+.lineup .pull dt .pull-btn a {
   display: block;
-  width: 100%;
-  position: relative;
-  overflow: hidden;
-}
-.bg-fix .inner {
-  display: block;
-  width: 100%;
-  transform: translateX(-100%);
-  transition: 0.7s ease-out;
-  position: relative;
-  z-index: 1;
-}
-.bg-fix .outer.on .inner {
-  transform: translateX(0);
-}
-.bg-fix .outer.on::after {
-  transform: translateX(100%);
-}
-
-.bg-fix .sec04 .txt{
-  font-size: 20px;
-  margin-bottom: 80px;
-  line-height: 1.5;
+  color: #fff;
+  box-sizing: border-box;
   text-align: center;
+  display: none;
+  cursor: pointer;
 }
-.bg-fix .sec04 .lead{
-  font-size: 16px;
+.lineup .pull dt .pull-btn span {
+  display: block;
+  box-sizing: border-box;
+  text-align: center;
+  display: none;
+  cursor: pointer;
+}
+.lineup .pull dt .pull-btn a.on,
+.lineup .pull dt .pull-btn span.on {
+  display: block;
+}
+.lineup .pull dt .pull-btn a.closes:after,
+.lineup .pull dt .pull-btn span.closes:after {
+  border-top: 0;
+}
+.lineup .pull dd {
+  margin: 80px auto;
+  box-sizing: border-box;
+  display: none;
+}
+.lineup .pull dd.on {
+  display: block;
+}
+.lineup .pull dd .list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 60px;
+}
+.lineup .pull dd .list li{
+  width: 50%;
+}
+.lineup .pull dd .list li.texts{
+  width: 45%;
+  text-align: left;
+}
+.lineup .pull dd .list .name{
+  font-size: 40px;
+  line-height: 1.6;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.lineup .pull dd .list .info{
+  font-size: 12px;
   line-height: 1.8;
+  margin-bottom: 15px;
 }
-.bg-fix .sec04 .lead .mini{
-  font-size: 13px;
+.lineup .pull dd .list .price{
+  font-size: 11px;
+  line-height: 1.8;
+  margin-bottom: 15px;
 }
-.bg-fix .sec04 .logo{
+.lineup .pull dd .list .price span{
+  font-size: 28px;
+}
+.lineup .list .btn01{
+  text-align: center;
   max-width: 300px;
   margin: 0;
 }
-.bg-fix .sec04 .list01{
-  margin-bottom: 30px;
+.lineup .list .btn01 a span{
+  background: #000;
+  border-radius: 30px;
+  display: block;
+  padding: 20px 0 18px;
+  font-size: 14px;
+  color: #fff;
+  transition: .3s;
 }
-.bg-fix .sec04 .list01 li{
-  text-align: left;
-  display: inline-block;
-  vertical-align: top;
-  width: 38%;
+.lineup .list .btn01 a:hover{
+  opacity: 1;
 }
-.bg-fix .sec04 .list01 li:last-child{
-  width: 60%;
+.lineup .list .btn01 a span:hover{
+  padding-left: 8px;
 }
-
 
 .family{
   text-align: center;
@@ -983,155 +975,6 @@ video {
   margin-bottom: 80px;
 }
 
-
-.sec03 {
-  padding: 80px 0;
-  background-color: #fff;
-  text-align: center;
-}
-.sec03 .logo{
-  max-width: 130px;
-  margin: 0 auto 40px;
-}
-.sec03 .tit{
-  font-size: 64px;
-  margin-bottom: 10px;
-}
-.sec03 .txt{
-  font-size: 24px;
-  margin-bottom: 30px;
-}
-.sec03 .mini{
-  font-size: 12px;
-  line-height: 1.4;
-  margin-bottom: 80px;
-}
-.sec03 .slick-dots li button{
-  background: #F4EFE9;
-}
-.sec03 .slick-dots .slick-active button{
-  background: #2d46e0;
-}
-.sec03 .car-type{
-  font-size: 12px;
-  border: 1px solid;
-  display: inline-block;
-  padding: 6px 10px;
-  box-sizing: border-box;
-  border-radius: 50px;
-}
-.sec03 .wrap{
-  max-width: 1200px;
-  width: 94%;
-  margin: 0 auto;
-}
-.sec03 .line{
-  text-align: center;
-}
-.sec03 .list{
-  position: relative;
-  margin: 10px 0 100px;
-}
-.sec03 .list a:hover{
-  opacity: inherit;
-}
-.sec03 .num{
-  position: absolute;
-  bottom: -65px;
-  left: 160px;
-}
-.sec03 .list .tit{
-  font-size: 18px;
-  line-height: 1.6;
-  text-align: center;
-  margin-bottom: 40px;
-}
-.sec03 .list .color{
-  font-size: 20px;
-  color: #2d46e0;
-  padding-right: 10px;
-}
-.sec03 .list .big{
-  font-size: 44px;
-}
-.sec03 .slider .slick-slide{
-  margin: 0 10px;
-}
-.sec03 .image{
-  position: relative;
-}
-.sec03 .image.none{
-  pointer-events: none;
-}
-.sec03 a .arrow{
-  position: absolute;
-  top: 88%;
-  right: 3%;
-  border: 1px solid #000;
-  padding: 13px 6px;
-  border-radius: 50px;
-  transition: .3s;
-}
-.sec03 a .arrow-right {
-  display: inline-block;
-  vertical-align: middle;
-  color: #000;
-  line-height: 1;
-  position: relative;
-  width: 1em;
-  height: 0.1em;
-  background: currentColor;
-}
-.sec03 a .arrow-right::before {
-  content: '';
-  width: 0.65em;
-  height: 0.65em;
-  border: 0.1em solid currentColor;
-  border-left: 0;
-  border-bottom: 0;
-  transform: rotate(45deg);
-  transform-origin: top right;
-  position: absolute;
-  top: 50%;
-  right: -0.05em;
-  box-sizing: border-box;
-}
-/*
-.sec03 a{
-  opacity: 1;
-}
-*/
-.sec03 a:hover .arrow{
-/*  background: transparent;*/
-  color: #fff;
-  background: #000;
-}
-.sec03 a:hover .arrow-right {
-  color: #fff;
-  background: currentColor;
-}
-
-.sec03 .btn00 {
-  max-width: 420px;
-  margin: auto;
-}
-.sec03 .btn00 a span{
-  background: #000;
-  border-radius: 30px;
-  display: block;
-  padding: 20px 0 18px;
-  font-size: 14px;
-  color: #fff;
-  transition: .3s;
-}
-.sec03 .btn00 a:hover{
-  opacity: 1;
-}
-.sec03 .btn00 a span:hover{
-  padding-left: 8px;
-}
-
-
 .title{
   font-size: 40px;
   line-height: 1.5;
@@ -1204,7 +1047,6 @@ video {
   border-bottom: 1px solid #d1d1d1;
   border-top: 1px solid #d1d1d1;
   padding: 80px 0;
-  margin-top: 100px;
 }
 .sns.instagram .tit05{
     margin-top: 0px;
@@ -1747,9 +1589,6 @@ video {
     width: 30%;
   }
     
-  .sec03 .num{
-    bottom: -55px;
-  }
   .sec04 .text-img{
     vertical-align: text-top;
     height: 18px;
@@ -1904,81 +1743,6 @@ video {
   width: 100%;
   margin-bottom: 40px;
 }
- 
-.bg-fix .parallax {
-  background: none;
-  position: relative;
-  top: auto;
-  height: auto;
-}
-.bg-fix .area {
-  padding: 20px 20px 60px;
-/*
-  background-color: #2d46e0;
-  color: #fff;
-  border-radius: 0;
-  margin-bottom: 60px;
-*/
-}
-.bg-fix .area .txt{
-  margin-bottom: 20px;
-}
-.bg-fix .area .info {
-  margin-bottom: 20px;
-}
-.bg-fix .area .mini {
-  margin-top: 0;
-}
-.bg-fix .area .img01{
-  max-width: 400px;
-  margin: 0 auto 30px;
-}
-.bg-fix .area .sub-tit{
-  font-size: 14px;
-  line-height: 1.4;
-  margin-bottom: 20px;
-}
-.bg-fix .area .tit{
-  font-size: 34px;
-  margin-bottom: 20px;
-}
-.bg-fix .present {
-  position: relative;
-  top: auto;
-}
-.bg-fix .sec04 {
-  margin-top: 0;
-}
-.bg-fix .sec04 .image{
-  margin-bottom: 40px;
-}
-.bg-fix .sec04 .tit img{
-  max-width: 280px;
-  height: auto;
-  display: block;
-  margin: 0 auto;
-}
-.bg-fix .sec04 .tit {
-  bottom: 20px;
-}
-.bg-fix .sec04 .image{
-  margin-bottom: 40px;
-}
-.bg-fix .sec04 .txt{
-  font-size: 15px;
-  margin-bottom: 40px;
-}
-.bg-fix .sec04 .logo{
-  max-width: 270px;
-  margin: 0 auto 20px;
-}
-.bg-fix .sec04 .list01 li {
-  display: block;
-  width: 100%;
-}
-.bg-fix .sec04 .list01 li:last-child {
-  width: 100%;
-}
 
 .sec02 {
   padding-bottom: 20px;
@@ -2022,46 +1786,6 @@ video {
 }
 .sec02 .model .tit02 {
   margin-bottom: 30px;
-}
-    
-.sec03 {
-  padding: 40px 0 60px;
-}
-.sec03 .tit {
-  font-size: 40px;
-}
-.sec03 .txt{
-  font-size: 16px;
-}
-.sec03 .mini{
-  margin-bottom: 40px;
-}
-.sec03 .list{
-  margin-top: 30px;
-  margin-bottom: 60px;
-}
-.sec03 .list .tit{
-  font-size: 16px;
-  word-break: break-all;
-  margin-bottom: 20px;
-}
-.sec03 .list .color{
-  font-size: 14px;
-}
-.sec03 .list .big{
-  font-size: 26px;
-  line-height: 1.2;
-}
-.sec03 .slider .slick-slide{
-  margin: 0 10px;
-}
-.sec03 .logo {
-  margin: 0 auto 20px;
-  width: 100px;
-}
-.sec03 .num{
-  bottom: -32px;
-  left: 128px;
 }
     
 .family {

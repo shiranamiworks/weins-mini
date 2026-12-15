@@ -20,24 +20,24 @@ $(function(){
   }
 });
 
-//$(function(){
-//$('.main-visual .line03')
-//    .animate({'opacity':'1'}, 600)
-//    .animate({'height':'52%'}, 700);
-//        
-//$('.main-visual .line04')
-//    .animate({'opacity':'1'}, 600)
-//    .animate({'width':'54%'}, 700);
-//        
-//$('.main-visual .line05')
-//    .animate({'opacity':'1'}, 600)
-//    .animate({'width':'10%'}, 700);
-//        
-//$('.main-visual .mv01')
-//    .animate({'opacity':'1'}, 800)
-//    .animate({'left':'3%'}, 600)
-//    
-//});
+$(function(){
+$('.main-visual .line03')
+    .animate({'opacity':'1'}, 600)
+    .animate({'height':'60%'}, 700);
+        
+$('.main-visual .line04')
+    .animate({'opacity':'1'}, 600)
+    .animate({'width':'53%'}, 700);
+        
+$('.main-visual .line05')
+    .animate({'opacity':'1'}, 600)
+    .animate({'width':'10%'}, 700);
+        
+$('.main-visual .mv01')
+    .animate({'opacity':'1'}, 800)
+    .animate({'left':'3%'}, 600)
+    
+});
 
 $(function(){
   $('.roop-img').slick({
@@ -52,6 +52,20 @@ $(function(){
     pauseOnHover: false, // スライダーにマウスホバーした時にスライドを停止させるか
   });
 });
+
+$(function () {
+  if ($("#top").length) {
+    $(window).on("load", function () {});
+    $(".pull-btn a,.pull-btn span").on("click", function (event) {
+      event.preventDefault();
+      $(this).siblings("a").addClass("on");
+      $(this).siblings("span").addClass("on");
+      $(this).removeClass("on");
+      $(this).parents(".pull").find("dd").stop(true, true).slideToggle(300);
+    });
+  }
+});
+
 
 //$(function(){
 //  if($("#top").length){
