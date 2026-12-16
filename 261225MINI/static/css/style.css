@@ -229,7 +229,7 @@ End-responsible-contents  only-pc
 }
 #fixed{
   position: fixed;
-  bottom: 260px;
+  bottom: 300px;
   right: -255px;
   z-index: 10000;
   opacity: 1;
@@ -242,7 +242,7 @@ End-responsible-contents  only-pc
 #fixed02{
   position: fixed;
   bottom: 100px;
-  right: -225px;
+  right: -255px;
   z-index: 10000;
   opacity: 1;
   transition: 0.5s ease;
@@ -512,7 +512,7 @@ video {
   width: 33.333%;
 }
 .intro .list .info{
-  margin: 40px auto 0;
+  margin: 40px auto 30px;
   padding: 0 10px;
 }
 .intro .list .price{
@@ -536,9 +536,31 @@ video {
 .intro .list .btn00 a:hover{
   opacity: 1;
 }
-.intro .list .btn00 a span:hover{
+.intro .list a span:hover{
   padding-left: 8px;
 }
+
+.intro .btn-big{
+  max-width: 1000px;
+  margin: 80px auto 0;
+  padding: 0 10px;
+}
+.intro .btn-big a span{
+  background: #fff;
+  border-radius: 30px;
+  display: block;
+  padding: 26px 0 20px;
+  font-size: 20px;
+  color: #000;
+  transition: .3s;
+}
+.intro .btn-big a:hover{
+  opacity: 1;
+}
+.intro .btn-big a span:hover{
+  padding-left: 10px;
+}
+
 .intro .green-bg{
   background: #26D6C2;
   padding: 80px 0;
@@ -1006,6 +1028,8 @@ video {
 */
 
 .sns{
+    width: 90%;
+    margin: auto;
     background: #fff;
     position: relative;
     border-bottom: 1px solid #d1d1d1;
@@ -1045,7 +1069,7 @@ video {
 .sns.instagram {
   background: #fff;
   border-bottom: 1px solid #d1d1d1;
-  border-top: 1px solid #d1d1d1;
+/*  border-top: 1px solid #d1d1d1;*/
   padding: 80px 0;
 }
 .sns.instagram .tit05{
@@ -1274,15 +1298,14 @@ video {
     margin-bottom: 0px;
 }
 .stores .list02{
-  max-width: 860px;
+  max-width: 950px;
   margin: 50px auto;
   text-align: center;
 }
 .stores .list02 li{
   display: inline-block;
   vertical-align: middle;
-  width: 18%;
-  margin-right: 2%;
+  width: 16%;
 }
 /*
 .stores .list02 li .eco-mark{
@@ -1290,7 +1313,8 @@ video {
 }
 */
 .stores .list02 li:last-child{
-  width: 70%;
+  width: 80%;
+  margin-right: 0;
 }
 .stores .list02 .txt01{
   font-size: 26px;
@@ -1299,12 +1323,11 @@ video {
 .stores .list02 .txt01 img{
   width: 55%;
 }
-/*
 .stores .list02 .lead{
   text-align: center;
-  font-size: 16px;
+  font-size: 18px;
+  line-height: 1.6;
 }
-*/
 .stores .list02 .mini{
   font-size: 13px;
   image-orientation: 1.8;
