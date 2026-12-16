@@ -283,9 +283,14 @@ End-responsible-contents  only-pc
     bottom: 0;
     right: auto;
     left: 0;
-    width: 100%;
+    width: 50%;
   }
-/*
+  #fixed02{
+    bottom: 0;
+    right: 0;
+    left: auto;
+    width: 50%;
+  }
   .fixed-banner {
     max-width: inherit;
     width: 50%;
@@ -296,7 +301,6 @@ End-responsible-contents  only-pc
     transform: translateY(0);
     z-index: 30;
   }
-*/
   .fixed-banner.bnr02{
     top: auto;
     bottom: 0;
@@ -455,14 +459,14 @@ video {
 
 @media screen and (max-width:768px) {
   .main-visual .line01{
-    bottom: 13%;
+    bottom: 16%;
 }
 .main-visual .line02{
-    bottom: 15%;
-    height: 77%
+    bottom: 16%;
+    height: 74%
 }
 .main-visual .line03{
-    bottom: 15%;
+    bottom: 16%;
 }
 .main-visual .line05{
    top:  8%;
@@ -502,6 +506,7 @@ video {
 }
 .intro .list-tit{
   max-width: 420px;
+  width: 90%;
   margin: 80px auto 40px;
 }
 .intro .list{
@@ -551,6 +556,7 @@ video {
   display: block;
   padding: 26px 0 20px;
   font-size: 20px;
+  line-height: 1.4;
   color: #000;
   transition: .3s;
 }
@@ -588,13 +594,14 @@ video {
 .lineup .pull dt {
   position: relative;
   margin: auto;
-  padding: 30px 0 26px;
+  padding: 30px 0 24px;
   background: #000;
   color: #fff;
 }
 .lineup .pull dt .tit {
   text-align: center;
   font-size: 26px;
+  line-height: 1.4;
 }
 .lineup .pull dt .pull-btn {
   margin: auto;
@@ -1738,9 +1745,10 @@ video {
 }
 
 .intro{
-  padding: 30px 0;
+  padding: 30px 0 0;
 }
 .intro .tit{
+  width: 90%;
   font-size: 20px;
   margin-bottom: 40px;
 }
@@ -1749,15 +1757,25 @@ video {
   line-height: 1.6;
   margin-bottom: 40px;
 }
-.intro .fukidashi{
-  max-width: 397px;
-  margin: 0 auto 40px;
+.intro .mini{
+  text-align: left;
+  margin-bottom: 60px;
+}
+.intro .img01{
+  width: 90%;
+  margin-bottom: 60px;
 }
 .intro-txt{
+  background-color: #fff;
+  color: #000;
   font-size: 22px;
   line-height: 1.6;
-  margin-bottom: 40px;
-}  
+  padding: 10px 0 8px;
+}
+.intro .list-tit{
+  padding: 40px 0 20px;
+  margin: auto;
+}
 .intro .list{
   margin: 0px auto 40px;
   display: block;
@@ -1765,6 +1783,46 @@ video {
 .intro .list li{
   width: 100%;
   margin-bottom: 40px;
+}
+.intro .btn-big {
+  margin: 40px auto 0;
+}
+.intro .btn-big a span{
+  border-radius: 50px;
+  padding: 18px 0 14px;
+  font-size: 18px;
+}
+.intro .green-bg {
+  padding:0 0 40px;;
+}
+    
+.lineup .pull dt {
+  padding: 20px 0 16px;
+}
+.lineup .pull dt .tit {
+    font-size: 22px;
+}
+.lineup .pull dd .list {
+  display: block;
+  margin-bottom: 30px;
+}
+.lineup .pull dd .list li {
+    width: 100%;
+}
+.lineup .pull dd .list li.texts {
+    width: 100%;
+}
+.lineup .pull dd .list .name {
+    font-size: 30px;
+    margin-bottom: 0;
+    margin-top: 10px;
+    line-height: 1.2;
+}
+.lineup .pull dd .list .info {
+    font-size: 14px;
+}
+.lineup .list .btn01 {
+    margin: auto;
 }
 
 .sec02 {
@@ -1906,7 +1964,7 @@ video {
       width: 100%;
    }
   .sns.instagram {
-    margin-top: 50px;
+/*    margin-top: 50px;*/
     padding: 40px 0;
    }
    .sns .insta{
@@ -1954,11 +2012,6 @@ video {
   font-size: 15px;
   text-align: center;
 }
-    
-  .eco-mark{
-    width: 160px;
-    margin: auto;
-  }
   .eco-text{
     font-size: 14px;
     text-align: center;
@@ -2012,6 +2065,18 @@ video {
   .store-list .link a{
     font-size: 18px;
   }
+  .stores .list02 {
+    margin: 0 auto;
+  }
+  .stores .list02 li {
+    width: 35%;
+    margin-bottom: 10px;
+  }
+  .stores .list02 .lead {
+    font-size: 15px;
+    line-height: 1.6;
+}
+}
   .page-top {
     bottom: 12%;
 }
