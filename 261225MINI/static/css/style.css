@@ -1231,7 +1231,7 @@ video {
 .annotation{
   font-size: 12px;
   line-height: 1.5;
-  margin-top: 50px;
+  margin: 30px 0;
   border-bottom: 1px solid #d1d1d1;
   border-top: 1px solid #d1d1d1;
   padding: 30px 0;
@@ -1244,7 +1244,7 @@ video {
 .pageTabs li {
   float: left;
   width: 48%;
-  padding-right: 0 !important!;
+  padding-right: 0 !important;
   padding-bottom: 0;
   font-size: 14px;
 }
@@ -1604,10 +1604,11 @@ video {
     position: fixed;
     display: block;
     width: 40px;
-    bottom: 10px;
+    bottom: 2%;
     right: 10px;
     z-index: 9;
 }
+
 
 @media screen and (max-width:1024px) {
   .pageTabs {
@@ -2076,11 +2077,12 @@ video {
     font-size: 15px;
     line-height: 1.6;
 }
+    
+.page-top {
+    bottom: 9%;
 }
-  .page-top {
-    bottom: 2%;
 }
-}
+
 
 footer {
   width: 100%;
@@ -2099,7 +2101,7 @@ footer .image{
   }
   footer{
     width:90%;
-    margin: 30px auto 110px;
+    margin: 0px auto 40px;
   }
 }
 
